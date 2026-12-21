@@ -1,0 +1,24 @@
+name: quran_bshar
+description: تطبيق قرآن كريم يعمل بدون إنترنت بحجم صغير - تطوير وبرمجة BASHAR
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/surahs.json
+    - assets/data/quran_pages.json
